@@ -2107,10 +2107,11 @@ async function doLogin(){
   let success=false;
   try {
     const res=await fetch(API_BASE+'?action=login',{method:'POST',credentials:'include',headers:{'Content-Type':'application/json'},body:JSON.stringify({user:u,pass:p})});
+    if(!res.ok) throw new Error('backend unavailable ('+res.status+')');
     const data=await res.json();
     success=!!data.ok;
   } catch(e) {
-    // Backend unreachable (e.g. local testing without the PHP server running) — fall back to local-only check
+    // Backend unreachable, blocked, or returned a non-OK status (e.g. no PHP backend deployed) — fall back to local-only check
     const creds=load(K.creds,{user:'admin',pass:'propvista2024'});
     success=(u===creds.user&&p===creds.pass);
   }
