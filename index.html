@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>PropVista — Project Launcher</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; background:#1a2340; color:#fff; min-height:100vh; margin:0; display:flex; align-items:center; justify-content:center; }
+  .box { text-align:center; }
+  h1 { font-size: 1.5rem; margin-bottom: .5rem; }
+  p { color: #cbd5e1; margin-bottom: 2rem; }
+  .links { display:flex; gap:1rem; justify-content:center; }
+  a { padding: .9rem 1.75rem; border-radius: .6rem; text-decoration:none; font-weight:700; }
+  .site { background:#e8821a; color:#fff; }
+  .admin { background:#fff; color:#1a2340; }
+</style>
+</head>
+<body>
+  <div class="box">
+    <h1>PropVista Realty</h1>
+    <p>Run via <code>node server.js</code> so the site and admin dashboard share data, then choose:</p>
+    <div class="links">
+      <a class="site" href="/website/">Open Public Website</a>
+      <a class="admin" href="/admin/">Open Admin Dashboard</a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Block all direct web access to the SQLite database file (contains lead PII).
+# Only api.php (server-side PHP) should ever read/write this folder.
+Require all denied
+Order deny,allow
+Deny from all
